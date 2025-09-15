@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Order</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style5.css')}}">
+    
+</head>
+<body>
+    <div class="container">
+    <h2>your orders</h2>
+    {% if orders%}
+    <ul>
+        {% for order in orders %}
+        <li>{{order.item}}-₹{{order.price}}</li>
+        
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>No order placed yet.</p>
+    {% endif %}
+    <h2>Total Bill:₹{{total_bill}}</h2>
+    </div>
+    <div class="centre">
+    <a href="/menu">Back to menu</a>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Login Form</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style2.css')}}">
+    
+</head>
+<body>
+
+  <div class="video-background">
+        <video autoplay muted loop>
+            <source src="static/images/hero_video.mp4" type="video/mp4">
+            
+        </video>
+    </div>
+
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+        <ul style="color: red;">
+            {% for message in messages %}
+                <li>{{ message }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+{% endwith %}
+
+<header class="header">
+        <h1>Restaurant Cafe</h1>
+    </header>
+
+<div class="container">
+    <h2>Login Form</h2>
+    <form method="POST" action="/login">
+          <label>Name:</label><br>
+        <input type="text" name="name" placeholder="Enter your name" required><br>
+          <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email" required><br>
+          <label>password:</label><br>
+        <input type="password" name="password" placeholder="Enter your password" required><br>
+        <br>
+        <button type="submit">Login</button>
+    </form>
+    <p>Don't hava an account?<a href="/">Register here</a></p>
+  </div>
+ <footer class="footer">
+        <p>&copy; 2025 Restaurant Cafe. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

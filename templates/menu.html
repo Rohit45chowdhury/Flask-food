@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Course Menu - Restaurant Cafe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style3.css') }}">
+</head>
+<body>
+<header class="header">  
+    <h1>Welcome, {{ name }}</h1>
+    <h2>Main Course Menu</h2>
+    </header>
+
+    <div class="container">
+        {% for item, price in menu['Main Course'].items() %}
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/' + item|replace(' ', '_')|lower + '.jpg') }}" alt="{{ item }}" class="item-image">
+                <div class="item-name">{{ item }}</div>
+                <div class="item-price">₹{{ price }}</div>
+                <a href="{{ url_for('order', item=item) }}">Order Now</a>
+            </div>
+        {% endfor %}
+    </div>
+
+    <a href="{{ url_for('orders_page') }}">View My Orders</a><br>
+    <a href="{{ url_for('logout') }}">Logout</a>
+
+</body>
+ <footer class="footer">
+        <p>&copy; 2025 Restaurant Cafe. All rights reserved.</p>
+    </footer>
+</html>
