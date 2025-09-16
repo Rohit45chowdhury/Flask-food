@@ -1,56 +1,51 @@
 [
     {
-        "email": "admin@example.com",
-        "item": "Spring Rolls",
-        "price": 4
-    },
-    {
-        "email": "admin@example.com",
-        "item": "Soda",
-        "price": 2
-    },
-    {
-        "email": "rohit@gmail.com",
-        "item": "Ice Cream",
-        "price": 4
-    },
-    {
-        "email": "admin@example.com",
+        "email": "admin@gmail.com",
         "item": "Pizza",
-        "price": 10
-    },
-    {
-        "email": "admin@example.com",
-        "item": "Garlic Bread",
-        "price": 3
+        "price": 79
     },
     {
         "email": "admin@gmail.com",
-        "item": "Spring Roll",
+        "item": "Burger",
         "price": 49
     },
     {
         "email": "admin@gmail.com",
+        "item": "Burger",
+        "price": 49
+    },
+    {
+        "email": "admin@gmail.com",
+        "item": "Burger",
+        "price": 49
+    },
+    {
+        "email": "admin@gmail.com",
+        "item": "Burger",
+        "price": 49
+    },
+    {
+        "email": "admin@gmail.com",
+        "item": "Burger",
+        "price": 49
+    },
+    {
+        "email": "admin@gmail.com",
+        "item": "Burger",
+        "price": 49
+    },
+    {
+        "email": "admin@gmail.com",
+        "item": "Burger",
+        "price": 49
+    },
+    {
+        "email": "admin@example.com",
         "item": "Pizza",
         "price": 79
     },
     {
-        "email": "admin@gmail.com",
-        "item": "Grilled Chicken",
-        "price": 119
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Pizza",
-        "price": 79
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Pizza",
-        "price": 79
-    },
-    {
-        "email": "admin@gmail.com",
+        "email": "admin@example.com",
         "item": "Pizza",
         "price": 79
     },
@@ -61,102 +56,7 @@
     },
     {
         "email": "admin@example.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@example.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@example.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@example.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Spring Roll",
-        "price": 49
-    },
-    {
-        "email": "choudharyrohit8454@gmail.com",
-        "item": "Spring Roll",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "jalebi",
-        "price": 20
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
-    },
-    {
-        "email": "admin@gmail.com",
-        "item": "Burger",
-        "price": 49
+        "item": "Bread",
+        "price": 19
     }
 ]

@@ -15,20 +15,18 @@ body {
 
 @media (max-width: 768px) {
     body {
-        background-size: cover; /* cover ki jagah contain mat use karo */
+        background-size: cover;
         background-position: center center;
     }
 }
 
-
-
-
 h2 {
     color: white;
-    font-size: 2em;
+    font-size: 1.8em;
     margin-bottom: 30px;
 }
-.centre{
+
+.centre {
     text-align: center;
 }
 
@@ -49,12 +47,57 @@ a:hover {
 }
 
 .container {
-    background-color: #3a3a3a; 
+    background-color: #3a3a3a;
     padding: 40px 30px;
     border-radius: 10px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    background-color: rgba(58, 58, 58, 0.9);
     max-width: 400px;
-    
     width: 100%;
     margin: 40px auto;
+    box-sizing: border-box;
 }
+
+@media (max-width: 600px) {
+    h2 {
+        font-size: 1.5em;
+        margin-bottom: 20px;
+    }
+
+ html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('images/resturent.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.container {
+    padding: 30px 20px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    background-color: rgba(58, 58, 58, 0.9);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+
+
+
+    a {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+}
+
+
